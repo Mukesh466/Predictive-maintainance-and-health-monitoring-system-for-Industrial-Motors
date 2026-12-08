@@ -41,12 +41,13 @@ python train.py --csv "path/to/your_kaggle_file.csv" --window 12 --epochs 35
 ```
 
 ## Output files
-- `data/cleaned_predictive_maintenance.csv`
-- `data/lstm_test_predictions.csv`
-- `models/lstm_rul.keras`
-- `models/feature_scaler.joblib`
-- `models/feature_columns.joblib`
-- `models/model_config.json`
+- <img width="731" height="449" alt="Screenshot 2026-12-06 215244" src="https://github.com/user-attachments/assets/d52513be-c4eb-4ed7-b100-28821f7ce2f1" />
+
+- <img width="953" height="415" alt="Screenshot 2026-12-06 215312" src="https://github.com/user-attachments/assets/7971e4e6-3648-41cd-8d8c-fc4c2d2edf25" />
+
+- <img width="959" height="506" alt="Screenshot 2026-12-06 215326" src="https://github.com/user-attachments/assets/3d2ac136-c3b1-4fae-8c0b-e5589da2a97b" />
+
+- <img width="959" height="507" alt="Screenshot 2026-12-06 215340" src="https://github.com/user-attachments/assets/4913a4e5-84f5-4890-88c0-b80503d31aa1" />
 
 ## Methodology notes
 - Data is sorted by machine and timestamp.
